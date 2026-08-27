@@ -119,10 +119,10 @@ updating when holding a key to scroll. Set to 0 to disable."
 
 (defvar evil-quickscope-mode-map
   (let ((map (make-sparse-keymap)))
-    (evil-define-key 'motion map "f" 'evil-quickscope-find-char)
-    (evil-define-key 'motion map "F" 'evil-quickscope-find-char-backward)
-    (evil-define-key 'motion map "t" 'evil-quickscope-find-char-to)
-    (evil-define-key 'motion map "T" 'evil-quickscope-find-char-to-backward)
+    (evil-define-key 'motion map [remap evil-find-char]             'evil-quickscope-find-char)
+    (evil-define-key 'motion map [remap evil-find-char-backward]    'evil-quickscope-find-char-backward)
+    (evil-define-key 'motion map [remap evil-find-char-to]          'evil-quickscope-find-char-to)
+    (evil-define-key 'motion map [remap evil-find-char-to-backward] 'evil-quickscope-find-char-to-backward)
     map)
   "Keymap for `evil-quickscope-mode'.")
 
